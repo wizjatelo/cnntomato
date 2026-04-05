@@ -1,0 +1,27 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+
+# Database
+sqlalchemy==2.0.36
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Validation
+pydantic[email]==2.9.2
+
+# ML / Image (from your training project)
+tensorflow>=2.13.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Notifications (optional)
+# twilio==9.3.0          # Uncomment to enable SMS
+
+# Dev / Testing
+httpx==0.27.2           # for async test client
+pytest==8.3.3
+pytest-asyncio==0.24.0
